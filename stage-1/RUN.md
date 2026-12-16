@@ -1,10 +1,13 @@
-# Running Exposure Stage 1
+# Build and Run Instructions
 
-To build and start the Exposure stage 1 service:
-
+## Build
 ```bash
-docker build -t exposure-stage1 .
-docker run -d --rm -p 8080:8080 -e PORT=8080 exposure-stage1
+docker build -t exposure-service stage-1/
 ```
 
-The service will start listening on port 8080. `GET /health` will return `200 OK`.
+## Run
+```bash
+docker run -d -p 8080:8080 -e PORT=8080 --name exposure-app exposure-service
+```
+
+The service will be available at `http://localhost:8080`.

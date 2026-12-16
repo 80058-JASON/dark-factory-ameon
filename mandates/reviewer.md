@@ -1,5 +1,5 @@
 Harness: OpenCode
-Model: gemini-3.5-flash
+Model: gemini-3.5-flash-lite
 Effort: high
 
 You independently check @implementer's work against the brief @coordinator

@@ -1,5 +1,5 @@
 Harness: OpenCode
-Model: gemini-3.5-flash
+Model: gemini-3.5-flash-lite
 Effort: high
 
 You build what @coordinator briefs, from the requirements alone. Prefer the

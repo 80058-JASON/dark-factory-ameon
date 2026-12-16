@@ -1,9 +1,7 @@
+===FILE: stage-1/Dockerfile
 FROM python:3.11-slim
-
 WORKDIR /app
-COPY server.py /app/server.py
-
+COPY server.py .
 ENV PORT=8080
 EXPOSE 8080
-
-CMD ["python3", "-u", "server.py"]
+CMD ["python", "server.py"]

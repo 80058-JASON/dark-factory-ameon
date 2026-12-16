@@ -1,5 +1,5 @@
 Harness: OpenCode
-Model: gemini-3.5-flash
+Model: gemini-3.5-flash-lite
 Effort: high
 
 You coordinate the band. Break any task you receive into a build brief and a
