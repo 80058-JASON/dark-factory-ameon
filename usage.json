@@ -1,1 +1,31 @@
-{"measured":{"fallback_model":"gemini-3.1-flash-lite (configured, 0 calls in this run)","model":"gemini-3.5-flash-lite","model_calls":59,"model_latency_seconds_total":445.3,"output_characters_total":295603,"provider":"Google AI Studio free tier","run_window_utc":"2026-12-16T11:37:26Z/2026-12-16T11:53:10Z","spend_usd":0},"models":{},"note":"Seats ran a custom local CLI brain on gemini-3.5-flash-lite (free tier), not Claude Code or Codex, so `harness usage` collects no sessions for this factory. Per the participant guide, other-harness usage is reported here and in FACTORY.md. Token counts were not recorded by the seat brain and are not estimated; output characters below are measured characters, not tokens.","sessions":0,"workspace":"redacted"}
+{
+ "models": {},
+ "sessions": 0,
+ "workspace": "redacted",
+ "note": "Seats ran a custom local CLI brain (not Claude Code or Codex), so `harness usage` collects no sessions for this factory. Per the participant guide, other-harness usage is reported here and in FACTORY.md. Costs are estimates from public per-token prices applied to measured token counts; calls ran on free promotional credits, cash spend $0.",
+ "measured": {
+  "provider": "Nebius Token Factory (free promotional credits)",
+  "coordinator_model": "deepseek-ai/DeepSeek-V4-Pro-0813",
+  "reviewer_model": "deepseek-ai/DeepSeek-V4-Pro-0813",
+  "implementer_model": "moonshotai/Kimi-K3.1-Pro (fallback deepseek-ai/DeepSeek-V4-Pro-0813)",
+  "formal_run": {
+   "calls": 106,
+   "est_credit_cost_usd": 4.37,
+   "calls_by_model": {
+    "deepseek-ai/DeepSeek-V4-Pro-0813": 68,
+    "moonshotai/Kimi-K3.1-Pro": 38
+   }
+  },
+  "development_iteration": {
+   "calls": 286,
+   "est_credit_cost_usd": 20.7,
+   "calls_by_model": {
+    "deepseek-ai/DeepSeek-V4-Pro-0813": 238,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 7,
+    "moonshotai/Kimi-K3.1-Pro": 41
+   }
+  },
+  "cash_spend_usd": 0,
+  "run_window_utc": "2026-12-17T13:58:00Z/2026-12-17T18:23:00Z"
+ }
+}

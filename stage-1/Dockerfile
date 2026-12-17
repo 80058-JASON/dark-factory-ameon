@@ -1,7 +1,13 @@
-===FILE: stage-1/Dockerfile
-FROM python:3.11-slim
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PORT=8000
+
 WORKDIR /app
-COPY server.py .
-ENV PORT=8080
-EXPOSE 8080
-CMD ["python", "server.py"]
+
+COPY service.py /app/service.py
+
+EXPOSE ${PORT}
+
+CMD ["python", "service.py"]
